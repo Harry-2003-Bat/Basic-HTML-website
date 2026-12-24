@@ -13,7 +13,7 @@ This project focuses on writing clean, semantic, and standards-compliant HTML5 w
 
 ## 🛠️ Built With
 - **HTML5**
-- **CSS**
+- **CSS3**
 
 ## 📂 Project Setup
 1. Clone the repository:
