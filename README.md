@@ -1,4 +1,4 @@
-# Basic HTML Website
+# Basic HTML/CSS Website
 
 A foundational web project developed to fulfill the **Basic HTML Website** project challenge from [roadmap.sh](https://roadmap.sh/projects/basic-html-website).
 
