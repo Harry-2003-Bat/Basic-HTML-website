@@ -12,7 +12,8 @@ This project focuses on writing clean, semantic, and standards-compliant HTML5 w
 - **Media & Tables:** Integrated tabular layouts and properly referenced media with descriptive `alt` attributes for accessibility.
 
 ## 🛠️ Built With
-- **HTML5** **CSS*
+- **HTML5**
+- **CSS**
 
 ## 📂 Project Setup
 1. Clone the repository:
